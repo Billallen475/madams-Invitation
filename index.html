@@ -8,134 +8,10 @@
 <title>For Erica(Mini me) 🤍</title>
 
 
-
 <style>
 
 @import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;700&family=Inter:wght@300;400;500&display=swap');
 
-
-/* MOBILE FIX FOR IPHONE */
-
-@media (max-width:600px){
-
-h1{
-font-size:34px;
-line-height:1.2;
-}
-
-
-.name{
-font-size:42px;
-letter-spacing:5px;
-}
-
-
-.content{
-
-padding:25px 20px 45px;
-
-}
-
-
-.label{
-
-font-size:9px;
-letter-spacing:4px;
-margin-bottom:18px;
-
-}
-
-
-p{
-
-font-size:14px;
-line-height:1.6;
-
-}
-
-
-button{
-
-padding:14px 28px;
-font-size:13px;
-
-}
-
-
-/* countdown page */
-
-#countdown .content{
-
-justify-content:flex-start;
-
-padding-top:70px;
-
-}
-
-
-.timer{
-
-gap:6px;
-margin:20px 0;
-
-}
-
-
-.timer div{
-
-min-width:55px;
-padding:10px 8px;
-
-}
-
-
-.timer span{
-
-font-size:22px;
-
-}
-
-
-.timer small{
-
-font-size:8px;
-
-}
-
-
-/* love letter */
-
-#countdown .love-footer{
-
-bottom:15px;
-
-width:92%;
-
-max-height:190px;
-
-padding:20px;
-
-border-radius:25px;
-
-}
-
-
-#countdown .love-footer h2{
-
-font-size:20px;
-
-}
-
-
-#countdown .love-footer p{
-
-font-size:13px;
-
-line-height:1.7;
-
-}
-
-}
 
 *{
 margin:0;
@@ -145,18 +21,17 @@ box-sizing:border-box;
 
 
 
-.content{
-    position:relative;
-    z-index:5;
+body{
 
-    width:min(92%,700px);
-    margin:auto;
+height:100dvh;
+width:100%;
 
-    padding:30px 20px 40px;
+overflow:hidden;
 
-    color:#fff;
+background:#000;
 
-    animation:fadeUp 1s ease;
+font-family:Inter,sans-serif;
+
 }
 
 
@@ -410,13 +285,23 @@ margin-bottom:25px;
 
 
 h1{
-    font-family:"Bodoni Moda",serif;
 
-    font-size:clamp(34px,7vw,52px);
 
-    line-height:1.15;
+font-family:"Bodoni Moda",serif;
 
-    margin-bottom:18px;
+
+font-size:52px;
+
+
+line-height:1.05;
+
+
+font-weight:500;
+
+
+margin-bottom:25px;
+
+
 }
 
 
@@ -424,17 +309,39 @@ h1{
 
 .name{
 
-font-size:clamp(42px,10vw,75px);
 
-letter-spacing:5px;
+font-size:75px;
 
-background:linear-gradient(120deg,#fff,#f6d8c8);
+
+letter-spacing:12px;
+
+
+
+background:
+
+linear-gradient(
+120deg,
+#ffffff,
+#f6d8c8
+);
+
 
 -webkit-background-clip:text;
 
 color:transparent;
 
-text-shadow:0 0 30px rgba(255,255,255,.25);
+
+
+text-shadow:
+
+0 0 40px rgba(255,255,255,.25);
+
+
+
+animation:
+
+nameReveal 2s ease;
+
 
 }
 
@@ -480,19 +387,20 @@ letter-spacing:12px;
 
 
 
-.timer{
+p{
 
-display:grid;
 
-grid-template-columns:repeat(2,1fr);
+font-size:16px;
 
-gap:14px;
 
-width:100%;
+line-height:1.8;
 
-max-width:340px;
 
-margin:25px auto;
+font-weight:300;
+
+
+color:rgba(255,255,255,.9);
+
 
 }
 
@@ -680,80 +588,33 @@ box-shadow:
 
 .timer{
 
-display:grid;
+display:flex;
 
-grid-template-columns:repeat(2,1fr);
+justify-content:center;
 
-gap:14px;
+gap:12px;
 
-width:100%;
-
-max-width:340px;
-
-margin:25px auto;
+margin:30px 0;
 
 }
 
 
-#countdown .love-footer{
+.timer div{
 
-position:absolute;
+background:rgba(255,255,255,.15);
 
-left:50%;
-
-transform:translateX(-50%);
-
-bottom:15px;
-
-width:calc(100% - 30px);
-
-max-width:700px;
-
-max-height:38vh;
-
-padding:22px;
-
-border-radius:28px;
-
-background:rgba(255,255,255,.08);
-
-border:1px solid rgba(255,255,255,.18);
-
-backdrop-filter:blur(25px);
-
--webkit-backdrop-filter:blur(25px);
-
-overflow-y:auto;
-
-overflow-x:hidden;
-
-box-shadow:0 20px 60px rgba(0,0,0,.45);
-
-text-align:left;
-
-}
-
-#countdown .love-footer::-webkit-scrollbar{
-
-width:6px;
-
-}
-
-#countdown .love-footer::-webkit-scrollbar-thumb{
-
-background:rgba(255,255,255,.35);
+border:1px solid rgba(255,255,255,.3);
 
 border-radius:20px;
 
-}
+padding:15px;
 
-#countdown .love-footer{
+min-width:65px;
 
-scrollbar-width:thin;
-
-scrollbar-color:rgba(255,255,255,.35) transparent;
+backdrop-filter:blur(15px);
 
 }
+
 
 .timer span{
 
@@ -776,141 +637,9 @@ text-transform:uppercase;
 
 }
 
-#countdown .content{
 
-display:flex;
 
-flex-direction:column;
 
-justify-content:center;
-
-align-items:center;
-
-height:100%;
-
-padding-bottom:20px;
-
-}
-
-
-#countdown .love-footer{
-
-position:absolute;
-
-bottom:25px;
-
-left:50%;
-
-transform:translateX(-50%);
-
-width:88%;
-
-max-height:210px;
-
-padding:28px 30px;
-
-
-background:
-rgba(255,255,255,0.08);
-
-
-border:
-1px solid rgba(255,255,255,0.25);
-
-
-border-radius:35px;
-
-
-backdrop-filter:blur(25px);
-
-
--webkit-backdrop-filter:blur(25px);
-
-
-box-shadow:
-
-0 15px 50px rgba(0,0,0,0.45);
-
-
-overflow-y:auto;
-
-
-text-align:left;
-
-
-z-index:20;
-
-}
-
-
-/* hide ugly scrollbar */
-
-#countdown .love-footer::-webkit-scrollbar{
-
-width:0px;
-
-}
-
-
-/* title */
-
-#countdown .love-footer h2{
-
-font-family:"Bodoni Moda",serif;
-
-font-size:26px;
-
-text-align:center;
-
-letter-spacing:1px;
-
-margin-bottom:18px;
-
-color:white;
-
-}
-
-
-
-/* message */
-
-#countdown .love-footer p{
-
-font-size:14px;
-
-line-height:1.9;
-
-color:rgba(255,255,255,0.9);
-
-font-weight:300;
-
-}
-
-img{
-
-max-width:100%;
-
-display:block;
-
-}
-
-*{
-
-max-width:100%;
-
-}
-
-html,body{
-
-overflow-x:hidden;
-
-}
-
-.page{
-
-overflow:hidden;
-
-}
 
 
 </style>
@@ -1349,34 +1078,6 @@ Counting every second until our little adventure begins...
 Get ready, Madam 😂🤍
 
 </p>
-
-<div class="love-footer">
-
-<h2>
-A Little Message For You 🤍
-</h2>
-
-<p>
-
-My Mini Me 🤍,<br><br>
-
-I don't know if you realize how much the little moments with you mean to me.
-
-It was never only about big moments. Sometimes it is the random laughs, the teasing, the little arguments, the conversations, and the memories we create that mean the most to me.<br><br>
-
-Even when I call you big forehead 😂, disturb you, or act like Mr Stranger, I hope you know there is always a genuine heart behind all the jokes.<br><br>
-
-From the day we met, to all the little memories we have created, I appreciate every moment with you. You have become someone who makes ordinary days feel special.<br><br>
-
-This countdown is not just counting seconds until a beach day. It is counting down to another memory, another smile, another story that belongs to us.<br><br>
-
-So Madam 🤍, get ready. Bring your beautiful smile, your laughter, and that big forehead energy 😂.<br><br>
-
-Mr Stranger is waiting 🌊🤍
-
-</p>
-
-</div>
 
 
 </div>
