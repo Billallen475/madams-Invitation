@@ -1,0 +1,1542 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+<title>For Erica(Mini me) 🤍</title>
+
+
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;700&family=Inter:wght@300;400;500&display=swap');
+
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+
+
+body{
+
+height:100dvh;
+width:100%;
+
+overflow:hidden;
+
+background:#000;
+
+font-family:Inter,sans-serif;
+
+}
+
+
+
+/* pages */
+
+
+.page {
+
+position:absolute;
+
+inset:0;
+
+height:100dvh;
+
+width:100%;
+
+
+display:flex;
+
+align-items:flex-end;
+
+
+background-size:cover;
+
+background-position:center;
+
+
+opacity:0;
+
+pointer-events:none;
+
+
+transform:scale(1.12);
+
+
+transition:
+opacity 1.2s ease,
+transform 2s ease;
+
+
+}
+
+
+
+.page.show{
+
+opacity:1;
+
+pointer-events:auto;
+
+transform:scale(1);
+
+}
+
+
+
+
+/* luxury dark overlay */
+
+
+.page::before{
+
+content:"";
+
+position:absolute;
+
+inset:0;
+
+
+background:
+
+linear-gradient(
+180deg,
+rgba(0,0,0,.15),
+rgba(0,0,0,.85)
+);
+
+
+}
+
+
+
+
+/* floating light */
+
+
+.page
+{
+
+align-items:center;
+
+text-align:center;
+
+}::after{
+
+content:"";
+
+position:absolute;
+
+width:300px;
+
+height:300px;
+
+top:10%;
+
+right:-100px;
+
+
+background:
+
+
+radial-gradient(
+circle,
+rgba(255,255,255,.18),
+transparent 70%
+);
+
+
+filter:blur(20px);
+
+
+animation:floatGlow 8s infinite alternate;
+
+
+}
+
+
+
+@keyframes floatGlow{
+
+from{
+
+transform:translateY(0);
+
+}
+
+
+to{
+
+transform:translateY(40px);
+
+}
+
+}
+
+
+
+
+
+.content{
+
+position:relative;
+
+z-index:5;
+
+
+width:100%;
+
+
+padding:
+
+35px
+
+28px
+
+75px;
+
+
+
+color:white;
+
+
+animation:
+
+fadeUp 1s ease;
+
+
+}
+
+
+
+
+@keyframes fadeUp{
+
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:none;
+
+}
+
+
+}
+
+
+
+
+
+/* first page */
+
+
+#home{
+
+align-items:center;
+
+text-align:center;
+
+}
+
+
+
+#home .content{
+
+padding-bottom:0;
+
+}
+
+
+
+
+
+.label{
+
+font-size:11px;
+
+letter-spacing:6px;
+
+text-transform:uppercase;
+
+opacity:.75;
+
+
+margin-bottom:25px;
+
+
+}
+
+
+
+
+h1{
+
+
+font-family:"Bodoni Moda",serif;
+
+
+font-size:52px;
+
+
+line-height:1.05;
+
+
+font-weight:500;
+
+
+margin-bottom:25px;
+
+
+}
+
+
+
+
+.name{
+
+
+font-size:75px;
+
+
+letter-spacing:12px;
+
+
+
+background:
+
+linear-gradient(
+120deg,
+#ffffff,
+#f6d8c8
+);
+
+
+-webkit-background-clip:text;
+
+color:transparent;
+
+
+
+text-shadow:
+
+0 0 40px rgba(255,255,255,.25);
+
+
+
+animation:
+
+nameReveal 2s ease;
+
+
+}
+
+
+
+
+@keyframes nameReveal{
+
+
+from{
+
+
+opacity:0;
+
+filter:blur(10px);
+
+letter-spacing:35px;
+
+
+}
+
+
+
+
+
+to{
+
+
+opacity:1;
+
+filter:blur(0);
+
+letter-spacing:12px;
+
+
+}
+
+
+
+}
+
+
+
+
+
+p{
+
+
+font-size:16px;
+
+
+line-height:1.8;
+
+
+font-weight:300;
+
+
+color:rgba(255,255,255,.9);
+
+
+}
+
+
+
+
+
+/* buttons */
+
+
+button{
+
+
+border:none;
+
+
+border-radius:60px;
+
+
+
+padding:
+
+17px 38px;
+
+
+
+margin-top:30px;
+
+
+font-size:15px;
+
+
+letter-spacing:.5px;
+
+
+cursor:pointer;
+
+
+transition:.35s;
+
+
+font-family:Inter,sans-serif;
+
+
+}
+
+
+
+
+
+button:hover{
+
+
+transform:translateY(-5px);
+
+
+}
+
+
+
+
+
+.primary{
+
+
+background:
+
+linear-gradient(
+135deg,
+#ffffff,
+#f4dfd5
+);
+
+
+
+color:#5b4038;
+
+
+box-shadow:
+
+
+0 15px 40px rgba(255,255,255,.25);
+
+
+}
+
+
+
+
+.choice{
+
+
+display:block;
+
+
+width:92%;
+
+
+margin-left:auto;
+
+margin-right:auto;
+
+
+
+background:
+
+rgba(255,255,255,.12);
+
+
+
+border:
+
+1px solid rgba(255,255,255,.4);
+
+
+
+color:white;
+
+
+
+backdrop-filter:
+
+blur(20px);
+
+
+
+box-shadow:
+
+
+0 15px 40px rgba(0,0,0,.25);
+
+
+
+}
+
+
+
+
+.choice:hover{
+
+
+background:white;
+
+color:#5b4038;
+
+
+}
+
+
+
+
+
+.locked{
+
+
+opacity:.35;
+
+
+}
+
+
+
+
+
+#no{
+
+
+position:absolute;
+
+
+background:white;
+
+
+color:#8b5660;
+
+
+
+box-shadow:
+
+0 10px 30px rgba(0,0,0,.3);
+
+
+
+}
+
+.timer{
+
+display:flex;
+
+justify-content:center;
+
+gap:12px;
+
+margin:30px 0;
+
+}
+
+
+.timer div{
+
+background:rgba(255,255,255,.15);
+
+border:1px solid rgba(255,255,255,.3);
+
+border-radius:20px;
+
+padding:15px;
+
+min-width:65px;
+
+backdrop-filter:blur(15px);
+
+}
+
+
+.timer span{
+
+display:block;
+
+font-size:28px;
+
+font-weight:bold;
+
+}
+
+
+.timer small{
+
+font-size:10px;
+
+letter-spacing:2px;
+
+text-transform:uppercase;
+
+}
+
+#countdown .content{
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+height:100%;
+
+padding-bottom:20px;
+
+}
+
+
+#countdown .love-footer{
+
+position:absolute;
+
+bottom:25px;
+
+left:50%;
+
+transform:translateX(-50%);
+
+width:88%;
+
+max-height:210px;
+
+padding:28px 30px;
+
+
+background:
+rgba(255,255,255,0.08);
+
+
+border:
+1px solid rgba(255,255,255,0.25);
+
+
+border-radius:35px;
+
+
+backdrop-filter:blur(25px);
+
+
+-webkit-backdrop-filter:blur(25px);
+
+
+box-shadow:
+
+0 15px 50px rgba(0,0,0,0.45);
+
+
+overflow-y:auto;
+
+
+text-align:left;
+
+
+z-index:20;
+
+}
+
+
+/* hide ugly scrollbar */
+
+#countdown .love-footer::-webkit-scrollbar{
+
+width:0px;
+
+}
+
+
+/* title */
+
+#countdown .love-footer h2{
+
+font-family:"Bodoni Moda",serif;
+
+font-size:26px;
+
+text-align:center;
+
+letter-spacing:1px;
+
+margin-bottom:18px;
+
+color:white;
+
+}
+
+
+
+/* message */
+
+#countdown .love-footer p{
+
+font-size:14px;
+
+line-height:1.9;
+
+color:rgba(255,255,255,0.9);
+
+font-weight:300;
+
+}
+
+
+
+
+</style>
+
+
+
+
+
+<!-- COVER -->
+
+
+<section class="page show"
+
+id="home"
+
+style="background-image:url(image2.jpg)">
+
+
+<div class="content">
+
+
+<div class="label">
+
+A LITTLE SURPRISE FOR
+
+</div>
+
+
+
+<h1 class="name">
+
+ERICA 🤍(big fore head)
+
+</h1>
+
+
+
+<p>
+
+I made something small for you...
+
+<br><br>
+
+A little adventure.
+
+A little memory.
+
+Just us.
+
+</p>
+
+
+
+<button class="primary"
+
+onclick="openPage('story')">
+
+OPEN YOUR INVITATION →
+
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- STORY -->
+
+
+<section class="page"
+
+id="story"
+
+style="background-image:url(emotional-black-white-photo-breakdown-relationship-two-people_336991-343.jpg)">
+
+
+<div class="content">
+
+
+<div class="label">
+
+A small problem
+
+</div>
+
+
+
+<h1>
+
+lets go out😌🤍
+
+</h1>
+
+
+
+<p>
+
+ mini me
+
+<br><br>
+
+But apparently I have to ask first...respectful man
+
+</p>
+
+
+
+
+<button class="primary"
+
+onclick="openPage('choices')">
+
+Continue
+
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- CHOICES -->
+
+
+
+<section class="page"
+
+id="choices"
+
+style="background-image:url(image2.jpg)">
+
+
+<div class="content">
+
+
+<div class="label">
+
+let's go out already 🤍
+
+</div>
+
+
+
+<h1>
+
+Please choose wisely
+
+</h1>
+
+
+
+<button class="choice"
+
+onclick="openPage('beach')">
+
+
+🌊 Beach Day
+
+<br>
+
+The correct answer 😌🤍
+
+</button>
+
+
+
+
+
+<button class="choice locked">
+
+
+🎬 Movies 🔒
+
+<br>
+
+You will probably sleep halfway 😂
+
+</button>
+
+
+
+
+
+
+<button class="choice locked">
+
+
+☕ A Long Day With Me 🔒
+
+<br>
+
+Warning: too much laughing may happen 😂
+
+</button>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- BEACH -->
+
+
+<section class="page"
+
+id="beach"
+
+style="background-image:url(eri.jpg)">
+
+
+<div class="content">
+
+
+<div class="label">
+
+your big forehead 
+would have still chose that anyways😌
+
+</div>
+
+
+
+<h1>
+
+Mr stranger
+
+</h1>
+
+
+
+<p>
+
+anyways good choice 😂
+
+<br><br>
+
+🌊 BEACH DAY
+
+</p>
+
+
+
+<button class="primary"
+
+onclick="openPage('details')">
+
+Show Details →
+
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- DETAILS -->
+
+
+<section class="page"
+
+id="details"
+
+style="background-image:url(silhouette-young-couple-field.jpg)">
+
+
+<div class="content">
+
+
+<div class="label">
+
+Mission Details
+
+</div>
+
+
+
+<h1>
+
+Operation:
+Beach Day 🌊
+
+</h1>
+
+
+
+<p>
+
+📅 Saturday
+
+<br>
+
+⏰ 10:00 AM
+
+<br><br>
+
+
+<br><br>
+
+Bring your smile...
+
+not this smile in the pic previous pic😂😭
+
+</p>
+
+
+
+<button class="primary"
+
+onclick="openPage('final')">
+
+One Last Question →
+
+</button>
+
+
+</div>
+
+
+</section>
+<!-- COUNTDOWN -->
+
+<section class="page"
+
+id="countdown"
+
+style="background-image:url(image2.jpg)">
+
+
+<div class="content">
+
+
+<div class="label">
+
+THE DAY IS COMING 🤍
+
+</div>
+
+
+<h1>
+
+Beach Day Countdown 🌊
+
+</h1>
+
+
+<p>
+
+Counting every second until our little adventure begins...
+
+</p>
+
+
+
+<div class="timer">
+
+
+<div>
+
+<span id="days">00</span>
+
+<small>Days</small>
+
+</div>
+
+
+<div>
+
+<span id="hours">00</span>
+
+<small>Hours</small>
+
+</div>
+
+
+<div>
+
+<span id="minutes">00</span>
+
+<small>Minutes</small>
+
+</div>
+
+
+<div>
+
+<span id="seconds">00</span>
+
+<small>Seconds</small>
+
+</div>
+
+
+</div>
+
+
+
+<p>
+
+Get ready, Madam 😂🤍
+
+</p>
+
+<div class="love-footer">
+
+<h2>
+A Little Message For You 🤍
+</h2>
+
+<p>
+
+My Mini Me 🤍,<br><br>
+
+I don't know if you realize how much the little moments with you mean to me.
+
+It was never only about big moments. Sometimes it is the random laughs, the teasing, the little arguments, the conversations, and the memories we create that mean the most to me.<br><br>
+
+Even when I call you big forehead 😂, disturb you, or act like Mr Stranger, I hope you know there is always a genuine heart behind all the jokes.<br><br>
+
+From the day we met, to all the little memories we have created, I appreciate every moment with you. You have become someone who makes ordinary days feel special.<br><br>
+
+This countdown is not just counting seconds until a beach day. It is counting down to another memory, another smile, another story that belongs to us.<br><br>
+
+So Madam 🤍, get ready. Bring your beautiful smile, your laughter, and that big forehead energy 😂.<br><br>
+
+Mr Stranger is waiting 🌊🤍
+
+</p>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- FINAL -->
+
+
+<section class="page"
+
+id="final"
+
+style="background-image:url(7280986350da93af4fc7e408a18b5243.jpg)">
+
+
+<div class="content">
+
+
+<div class="label">
+
+Important Question
+
+</div>
+
+
+
+<h1>
+
+Will you go on
+this outing with me? try pressing no i'm serious trust me😂😂
+
+</h1>
+
+
+
+<button class="primary"
+
+onclick="openPage('yes')">
+
+YES 🤍
+
+</button>
+
+
+
+<button id="no"
+
+onclick="moveNo()">
+
+NO 😅
+
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- YES -->
+
+
+<section class="page"
+
+id="yes"
+
+style="background-image:url(image2.jpg)">
+
+
+<div class="content">
+
+
+<div class="label">
+
+Confirmed
+
+</div>
+
+
+
+<h1>
+
+It's Official 🤍
+
+</h1>
+
+
+
+<p>
+
+Saturday.
+
+10:00 AM.
+
+<br><br>
+
+I'll come pick you up.
+will be in a white outfit
+
+<br><br>
+
+Get ready...
+
+and see you soon, Madam
+(Mr Stranger) 🤍
+
+</p>
+
+
+<button class="primary"
+
+onclick="openPage('countdown')">
+
+VIEW COUNTDOWN ⏳
+
+</button>
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<script>
+
+
+function openPage(id){
+
+
+document.querySelectorAll(".page")
+
+.forEach(page=>{
+
+page.classList.remove("show");
+
+});
+
+
+document.getElementById(id)
+
+.classList.add("show");
+
+
+}
+
+
+
+
+
+let noClicks=0;
+
+
+function moveNo(){
+
+
+let button=document.getElementById("no");
+
+
+noClicks++;
+
+
+button.style.left=Math.random()*60+"vw";
+
+button.style.top=Math.random()*55+"vh";
+
+
+
+if(noClicks==1){
+
+button.innerHTML="Are you sure? 👀";
+
+}
+
+
+else if(noClicks==2){
+
+button.innerHTML="Hmm... think again 😂";
+
+}
+
+
+else{
+
+button.innerHTML="NO button is leaving 😭";
+
+
+setTimeout(()=>{
+
+button.style.display="none";
+
+},700);
+
+
+}
+
+
+}
+
+// COUNTDOWN TO TOMORROW 10AM
+
+function getOutingTime(){
+
+let now = new Date();
+
+let outing = new Date();
+
+outing.setDate(now.getDate() + 1);
+
+outing.setHours(10);
+outing.setMinutes(0);
+outing.setSeconds(0);
+outing.setMilliseconds(0);
+
+return outing.getTime();
+
+}
+
+
+let outingDate = getOutingTime();
+
+
+
+setInterval(function(){
+
+
+let now = new Date().getTime();
+
+let distance = outingDate - now;
+
+
+
+if(distance < 0){
+
+document.getElementById("days").innerHTML="00";
+document.getElementById("hours").innerHTML="00";
+document.getElementById("minutes").innerHTML="00";
+document.getElementById("seconds").innerHTML="00";
+
+return;
+
+}
+
+
+
+document.getElementById("days").innerHTML =
+Math.floor(distance/(1000*60*60*24));
+
+
+
+document.getElementById("hours").innerHTML =
+Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+
+
+
+document.getElementById("minutes").innerHTML =
+Math.floor((distance%(1000*60*60))/(1000*60));
+
+
+
+document.getElementById("seconds").innerHTML =
+Math.floor((distance%(1000*60))/1000);
+
+
+
+},1000);
+
+
+setInterval(function(){
+
+let now = new Date().getTime();
+
+let distance = outingDate - now;
+
+
+document.getElementById("days").innerHTML =
+Math.floor(distance/(1000*60*60*24));
+
+
+document.getElementById("hours").innerHTML =
+Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+
+
+document.getElementById("minutes").innerHTML =
+Math.floor((distance%(1000*60*60))/(1000*60));
+
+
+document.getElementById("seconds").innerHTML =
+Math.floor((distance%(1000*60))/1000);
+
+
+},1000);
+
+
+
+</script>
+
+
+</body>
+
+</html>
